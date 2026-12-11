@@ -152,7 +152,7 @@ An email claims to come from Microsoft.
 
 The analyst should investigate whether:
 
-- The sender domain belongs to Microsoft.
+- The sender domain belongs to Microsoft(Microsoft is an example).
 - The sending infrastructure is consistent with the claimed organization.
 - The email passed relevant authentication checks.
 - The sender address contains suspicious modifications.
